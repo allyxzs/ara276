@@ -1,0 +1,14 @@
+{
+  "freelancers": [
+    {"nome": "Ana", "servico": "Design", "habilidades": ["identidade visual", "social media"],
+     "preco_hora": 90, "oferece_apoio": ["revisão de portfólio"], "busca_apoio": ["contrato"]},
+    {"nome": "Bruno", "servico": "Design", "habilidades": ["identidade visual"],
+     "preco_hora": 120, "oferece_apoio": ["contrato"], "busca_apoio": ["revisão de portfólio"]},
+    {"nome": "Clara", "servico": "Redação", "habilidades": ["blog"],
+     "preco_hora": 70, "busca_apoio": ["contrato"]}
+  ],
+  "pedidos": [
+    {"cliente": "Padaria fictícia Pão Dourado", "servico": "Design",
+     "habilidades": ["identidade visual"], "orcamento_hora_max": 100}
+  ]
+}
