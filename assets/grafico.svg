@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328">
+<rect width="760" height="328" rx="18" fill="#070907"/>
+<text x="36" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#f2f7e8">ARA 276 · Faixas de preço da rede</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#93a487">R$/hora fictícios da demo · mediana em lima · simulação local</text>
+<text x="36" y="120" font-family="sans-serif" font-size="14" fill="#dde8cf">Desenvolvimento (3 amostras)</text>
+<rect x="36" y="128" width="440" height="14" rx="7" fill="#1a2013"/>
+<rect x="322" y="128" width="110" height="14" rx="7" fill="#3f6212"/>
+<rect x="363" y="124" width="6" height="22" rx="3" fill="#a3e635"/>
+<text x="444" y="141" font-family="sans-serif" font-size="14" font-weight="bold" fill="#a3e635">mediana R$ 150/h</text>
+<text x="36" y="172" font-family="sans-serif" font-size="14" fill="#dde8cf">Design (3 amostras)</text>
+<rect x="36" y="180" width="440" height="14" rx="7" fill="#1a2013"/>
+<rect x="201" y="180" width="99" height="14" rx="7" fill="#3f6212"/>
+<rect x="231" y="176" width="6" height="22" rx="3" fill="#a3e635"/>
+<text x="312" y="193" font-family="sans-serif" font-size="14" font-weight="bold" fill="#a3e635">mediana R$ 90/h</text>
+<text x="36" y="224" font-family="sans-serif" font-size="14" fill="#dde8cf">Fotografia (2 amostras)</text>
+<rect x="36" y="232" width="440" height="14" rx="7" fill="#1a2013"/>
+<rect x="245" y="232" width="33" height="14" rx="7" fill="#3f6212"/>
+<rect x="258" y="228" width="6" height="22" rx="3" fill="#a3e635"/>
+<text x="290" y="245" font-family="sans-serif" font-size="14" font-weight="bold" fill="#a3e635">mediana R$ 102.5/h</text>
+<text x="36" y="276" font-family="sans-serif" font-size="14" fill="#dde8cf">Redação (2 amostras)</text>
+<rect x="36" y="284" width="440" height="14" rx="7" fill="#1a2013"/>
+<rect x="179" y="284" width="33" height="14" rx="7" fill="#3f6212"/>
+<rect x="193" y="280" width="6" height="22" rx="3" fill="#a3e635"/>
+<text x="224" y="297" font-family="sans-serif" font-size="14" font-weight="bold" fill="#a3e635">mediana R$ 72.5/h</text>
+</svg>
